@@ -54,4 +54,4 @@ You’ll then be presented with the MySQL monitor prompt:
 >mysql>
 
 
-## To generate a list of commands for the MySQL prompt, enter \h. You’ll then see:
+## To generate a list of commands for the MySQL prompt, enter \h. 
